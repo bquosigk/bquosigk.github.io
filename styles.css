@@ -204,3 +204,4 @@ dialog::backdrop{background:#000a}
 .prec q{font-style:italic}
 .prec .psrc{font-size:.72rem;color:var(--muted);margin:4px 12px 12px}
 .vrec .vv.o{color:#5b5b66}
+.ustat.cert{background:#e9f6ec;color:#21693a}
