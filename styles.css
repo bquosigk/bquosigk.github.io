@@ -153,7 +153,7 @@ dialog::backdrop{background:#000a}
 .pmark{display:inline-block;border-radius:999px;padding:.05rem .55rem;font-size:.74rem;font-weight:700;line-height:1.5;text-decoration:none;color:#1f2937;background:#fde68a;border:1px solid #b45309}
 .pmark:hover{text-decoration:underline}.mf:has(.pmark){flex-wrap:wrap}.mf .bdg{margin-top:0}.mf .pmark .pk{white-space:nowrap}
 .sbadge{background:#fff;border:1px solid #9ca3af;font-weight:600}.mf .bdg{justify-content:flex-start}
-.onb{display:block;font-size:.72rem;color:#555;font-style:italic;line-height:1.2;margin-top:.1rem}
+.onb{display:block;font-size:.72rem;color:#555;font-style:italic;line-height:1.2;margin-top:.1rem}.onb a{color:inherit;text-decoration:underline}
 /* suggest a source */
 .slink{display:block;margin-top:.35rem;font-size:.7rem;color:#aeacc8;text-decoration:underline;text-underline-offset:2px}.slink:hover,.slink:focus{color:#fff}
 .sform{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px 16px;margin:10px 0 20px;max-width:640px}
